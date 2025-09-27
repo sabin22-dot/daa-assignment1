@@ -1,0 +1,13 @@
+
+# OS / IDE
+.DS_Store
+**/.DS_Store
+.idea/
+*.iml
+
+# Maven build
+target/
+
+# Annotations (если вдруг появятся)
+**/generated-sources/
+
